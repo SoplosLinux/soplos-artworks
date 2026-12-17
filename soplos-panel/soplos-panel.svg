@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254">
+  <title>soplos-panel</title>
+  <defs>
+    <linearGradient id="o" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc21f"/><stop offset="1" stop-color="#ff6a12"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d5d63"/><stop offset="1" stop-color="#2b2b30"/></linearGradient>
+    <linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a2e"/><stop offset="1" stop-color="#18181b"/></linearGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffd8a4"/></linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="15"/><feOffset dy="18"/><feComponentTransfer><feFuncA type="linear" slope="0.55"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="b" x="-60%" y="-200%" width="220%" height="500%"><feGaussianBlur stdDeviation="24"/></filter>
+  </defs>
+  <ellipse cx="610" cy="1090" rx="420" ry="46" fill="#ff7a12" opacity="0.55" filter="url(#b)"/>
+  <g transform="rotate(-24 600 1100)" filter="url(#s)">
+    <rect x="400" y="250" width="400" height="620" rx="52" fill="url(#g)" stroke="url(#o)" stroke-width="12"/>
+    <rect x="448" y="305" width="130" height="130" rx="30" fill="url(#o)"/>
+  </g>
+  <g transform="rotate(24 600 1100)" filter="url(#s)">
+    <rect x="400" y="250" width="400" height="620" rx="52" fill="url(#g)" stroke="url(#o)" stroke-width="12"/>
+    <rect x="622" y="305" width="130" height="130" rx="30" fill="#fff3dc"/>
+  </g>
+  <g transform="rotate(0 600 1100)" filter="url(#s)">
+    <rect x="400" y="250" width="400" height="620" rx="52" fill="url(#d)" stroke="url(#o)" stroke-width="12"/>
+    <rect x="500" y="310" width="200" height="200" rx="50" fill="url(#o)"/>
+    <path d="M600 355 L618 396 L662 400 L629 430 L639 474 L600 450 L561 474 L571 430 L538 400 L582 396 Z" fill="#fff3dc"/>
+    <rect x="470" y="570" width="260" height="34" rx="17" fill="#fff3dc"/>
+    <rect x="470" y="640" width="210" height="28" rx="14" fill="#fff3dc" opacity="0.6"/>
+    <rect x="470" y="696" width="235" height="28" rx="14" fill="#fff3dc" opacity="0.6"/>
+    <rect x="470" y="768" width="260" height="58" rx="29" fill="url(#o)"/>
+  </g>
+  <g filter="url(#s)">
+    <path d="M938 938 L1064 1064" stroke="url(#o)" stroke-width="82" stroke-linecap="round"/>
+    <circle cx="840" cy="840" r="166" fill="#2a2a2e" fill-opacity="0.92" stroke="url(#o)" stroke-width="46"/>
+  </g>
+  <g fill="url(#o)"><rect x="765" y="765" width="64" height="64" rx="16"/><rect x="851" y="851" width="64" height="64" rx="16"/></g>
+  <g fill="#fff3dc"><rect x="851" y="765" width="64" height="64" rx="16"/><rect x="765" y="851" width="64" height="64" rx="16"/></g>
+</svg>
