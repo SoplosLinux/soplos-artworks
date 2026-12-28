@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1254" height="1254" viewBox="0 0 1254 1254">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="510" y1="60" x2="510" y2="1190" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#57575d"/>
+      <stop offset="1" stop-color="#2a2a2e"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="810" y1="60" x2="810" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b4b4bc"/>
+      <stop offset="1" stop-color="#77777f"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="856.5" y1="541" x2="856.5" y2="1057" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc21f"/>
+      <stop offset="1" stop-color="#ff6a12"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="1040" y1="495" x2="1040" y2="655" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c9c9d0"/>
+      <stop offset="1" stop-color="#77777f"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="1089.455" y1="410.587" x2="1089.455" y2="609" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff9a4a"/>
+      <stop offset="1" stop-color="#e85a0c"/>
+    </linearGradient>
+  </defs>
+  <title>soplos-terminal</title>
+  <g id="Layer_1" data-name="Layer 1">
+  </g>
+  <g id="Resplandor">
+  </g>
+  <g id="Archivo">
+  </g>
+  <g id="Editor">
+    <path id="ed-page" d="M160 60 L690 60 L930 300 L930 1120 C930 1166.667 906.667 1190 860 1190 L160 1190 C113.333 1190 90 1166.667 90 1120 L90 130 C90 83.333 113.333 60 160 60 Z" fill="url(#linear-gradient-1)" stroke="#1c1c1f" stroke-width="14" stroke-miterlimit="10"/>
+    <path id="ed-frame" d="M165 100 L674 100 L890 316 L890 1115 C890 1138.333 878.333 1150 855 1150 L165 1150 C141.667 1150 130 1138.333 130 1115 L130 135 C130 111.667 141.667 100 165 100 Z" fill="none" stroke="#ff9a1f" stroke-width="9" stroke-miterlimit="10"/>
+    <path id="ed-fold" d="M690 60 L690 230 C690 276.667 713.333 300 760 300 L930 300 Z" fill="url(#linear-gradient-2)" stroke="#1c1c1f" stroke-width="12" stroke-miterlimit="10"/>
+    <path id="ed-line-1" d="M235 220 L505 220 C524.33 220 540 235.67 540 255 L540 255 C540 274.33 524.33 290 505 290 L235 290 C215.67 290 200 274.33 200 255 L200 255 C200 235.67 215.67 220 235 220 Z" fill="#ffc21f"/>
+    <path id="ed-line-2" d="M325 372 L725 372 C744.33 372 760 387.67 760 407 L760 407 C760 426.33 744.33 442 725 442 L325 442 C305.67 442 290 426.33 290 407 L290 407 C290 387.67 305.67 372 325 372 Z" fill="#b4b4bc"/>
+    <path id="ed-line-3" d="M325 524 L515 524 C534.33 524 550 539.67 550 559 L550 559 C550 578.33 534.33 594 515 594 L325 594 C305.67 594 290 578.33 290 559 L290 559 C290 539.67 305.67 524 325 524 Z" fill="#ff7d1a"/>
+    <path id="ed-line-4" d="M415 676 L675 676 C694.33 676 710 691.67 710 711 L710 711 C710 730.33 694.33 746 675 746 L415 746 C395.67 746 380 730.33 380 711 L380 711 C380 691.67 395.67 676 415 676 Z" fill="#b4b4bc"/>
+    <path id="ed-line-5" d="M325 828 L495 828 C514.33 828 530 843.67 530 863 L530 863 C530 882.33 514.33 898 495 898 L325 898 C305.67 898 290 882.33 290 863 L290 863 C290 843.67 305.67 828 325 828 Z" fill="#ffc21f"/>
+    <path id="ed-line-6" d="M235 980 L415 980 C434.33 980 450 995.67 450 1015 L450 1015 C450 1034.33 434.33 1050 415 1050 L235 1050 C215.67 1050 200 1034.33 200 1015 L200 1015 C200 995.67 215.67 980 235 980 Z" fill="#ff7d1a"/>
+    <polygon id="ed-pencil-body" points="762,1057 1091,655 951,541 622,943" fill="url(#linear-gradient-3)" stroke="#1c1c1f" stroke-width="22" stroke-linejoin="round"/>
+    <line id="ed-pencil-edge" x1="700" y1="960" x2="985" y2="612" fill="none" stroke="#ffe27a" stroke-width="24" stroke-linecap="round" stroke-miterlimit="10"/>
+    <polygon id="ed-pencil-wood" points="584,1132 762,1057 622,943" fill="#f2d3a4" stroke="#1c1c1f" stroke-width="18" stroke-linejoin="round"/>
+    <polygon id="ed-pencil-tip" points="584,1132 647,1106 597,1066" fill="#1b1b1e" stroke="#1b1b1e" stroke-width="8" stroke-linejoin="round"/>
+    <polygon id="ed-pencil-ferrule" points="1091,655 1129,609 989,495 951,541" fill="url(#linear-gradient-4)" stroke="#1c1c1f" stroke-width="18" stroke-linejoin="round"/>
+    <path id="ed-pencil-eraser" d="M1129 609 L1174 554 C1197.333 526 1195 500.667 1167 478 L1104 426 C1076 403.333 1052.667 405.667 1034 433 L989 495 Z" fill="url(#linear-gradient-5)" stroke="#1c1c1f" stroke-width="18" stroke-linejoin="round"/>
+  </g>
+</svg>

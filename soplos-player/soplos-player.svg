@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1254" height="1254" viewBox="0 0 1254 1254">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="627" y1="100" x2="627" y2="1154" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#57575d"/>
+      <stop offset="1" stop-color="#2a2a2e"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="678.75" y1="311.887" x2="678.75" y2="738.113" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc21f"/>
+      <stop offset="1" stop-color="#ff6a12"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="740" y1="936" x2="740" y2="1084" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffe27a"/>
+      <stop offset="1" stop-color="#ffc21f"/>
+    </linearGradient>
+  </defs>
+  <title>soplos-terminal</title>
+  <g id="Layer_1" data-name="Layer 1">
+  </g>
+  <g id="Resplandor">
+  </g>
+  <g id="Archivo">
+  </g>
+  <g id="Player">
+    <path id="pl-body" d="M170 100 L1084 100 C1155.797 100 1214 158.203 1214 230 L1214 1024 C1214 1095.797 1155.797 1154 1084 1154 L170 1154 C98.203 1154 40 1095.797 40 1024 L40 230 C40 158.203 98.203 100 170 100 Z" fill="url(#linear-gradient-1)" stroke="#1c1c1f" stroke-width="16" stroke-miterlimit="10"/>
+    <path id="pl-screen" d="M185 175 L1069 175 C1107.66 175 1139 206.34 1139 245 L1139 805 C1139 843.66 1107.66 875 1069 875 L185 875 C146.34 875 115 843.66 115 805 L115 245 C115 206.34 146.34 175 185 175 Z" fill="#1b1b1e" stroke="#ff9a1f" stroke-width="12" stroke-miterlimit="10"/>
+    <path id="pl-play" d="M490 335 C490 311.667 500.667 306 522 318 L850 502 C873.333 517.333 873.333 532.667 850 548 L522 732 C500.667 744 490 738.333 490 715 Z" fill="url(#linear-gradient-2)" stroke="#ff8a1a" stroke-width="24" stroke-linejoin="round"/>
+    <path id="pl-track" d="M172 978 L1082 978 C1099.673 978 1114 992.327 1114 1010 L1114 1010 C1114 1027.673 1099.673 1042 1082 1042 L172 1042 C154.327 1042 140 1027.673 140 1010 L140 1010 C140 992.327 154.327 978 172 978 Z" fill="#1b1b1e"/>
+    <path id="pl-done" d="M172 978 L708 978 C725.673 978 740 992.327 740 1010 L740 1010 C740 1027.673 725.673 1042 708 1042 L172 1042 C154.327 1042 140 1027.673 140 1010 L140 1010 C140 992.327 154.327 978 172 978 Z" fill="#ff7d1a"/>
+    <path id="pl-knob" d="M740 936 L740 936 C780.869 936 814 969.131 814 1010 L814 1010 C814 1050.869 780.869 1084 740 1084 L740 1084 C699.131 1084 666 1050.869 666 1010 L666 1010 C666 969.131 699.131 936 740 936 Z" fill="url(#linear-gradient-3)" stroke="#1c1c1f" stroke-width="16" stroke-miterlimit="10"/>
+  </g>
+</svg>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1254" height="1254" viewBox="0 0 1254 1254">
+  <defs>
+    <filter id="filter-1" filterUnits="userSpaceOnUse" x="68" y="965" width="1048" height="240" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="24"/></filter>
+    <filter id="filter-2" filterUnits="userSpaceOnUse" x="14" y="59" width="1152" height="1052" data-vc-blend="multiply" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="15"/><feOffset dx="0" dy="18" result="shadow"/><feFlood flood-color="#000000" flood-opacity="0.55"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="linear-gradient-1" x1="590" y1="130" x2="590" y2="1040" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5d5d63"/>
+      <stop offset="1" stop-color="#2b2b30"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="590" y1="124" x2="590" y2="1046" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc21f"/>
+      <stop offset="1" stop-color="#ff6a12"/>
+    </linearGradient>
+    <filter id="filter-3" filterUnits="userSpaceOnUse" x="58.775" y="130.075" width="612.45" height="679.85" data-vc-blend="multiply" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="15"/><feOffset dx="0" dy="18" result="shadow"/><feFlood flood-color="#000000" flood-opacity="0.55"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="linear-gradient-3" x1="365" y1="201.075" x2="365" y2="738.925" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5d5d63"/>
+      <stop offset="1" stop-color="#2b2b30"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="365" y1="195.075" x2="365" y2="744.925" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc21f"/>
+      <stop offset="1" stop-color="#ff6a12"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="256.652" y1="289.619" x2="256.652" y2="423.281" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc21f"/>
+      <stop offset="1" stop-color="#ff6a12"/>
+    </linearGradient>
+    <filter id="filter-4" filterUnits="userSpaceOnUse" x="528.775" y="130.075" width="612.45" height="679.85" data-vc-blend="multiply" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="15"/><feOffset dx="0" dy="18" result="shadow"/><feFlood flood-color="#000000" flood-opacity="0.55"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="linear-gradient-6" x1="835" y1="201.075" x2="835" y2="738.925" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc21f"/>
+      <stop offset="1" stop-color="#ff6a12"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-7" x1="835" y1="195.075" x2="835" y2="744.925" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc21f"/>
+      <stop offset="1" stop-color="#ff6a12"/>
+    </linearGradient>
+    <filter id="filter-5" filterUnits="userSpaceOnUse" x="334" y="109" width="532" height="622" data-vc-blend="multiply" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="15"/><feOffset dx="0" dy="18" result="shadow"/><feFlood flood-color="#000000" flood-opacity="0.55"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="linear-gradient-8" x1="600" y1="180" x2="600" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2a2a2e"/>
+      <stop offset="1" stop-color="#18181b"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-9" x1="600" y1="174" x2="600" y2="666" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc21f"/>
+      <stop offset="1" stop-color="#ff6a12"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-10" x1="575" y1="436" x2="575" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc21f"/>
+      <stop offset="1" stop-color="#ff6a12"/>
+    </linearGradient>
+    <filter id="filter-6" filterUnits="userSpaceOnUse" x="16" y="459" width="1219.84" height="652" data-vc-blend="multiply" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="15"/><feOffset dx="0" dy="18" result="shadow"/><feFlood flood-color="#000000" flood-opacity="0.55"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="linear-gradient-11" x1="625.92" y1="530" x2="625.92" y2="1040" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4e4e55"/>
+      <stop offset="1" stop-color="#222226"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-12" x1="625.92" y1="524" x2="625.92" y2="1046" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc21f"/>
+      <stop offset="1" stop-color="#ff6a12"/>
+    </linearGradient>
+    <filter id="filter-7" filterUnits="userSpaceOnUse" x="375" y="669" width="460" height="222" data-vc-blend="multiply" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="15"/><feOffset dx="0" dy="18" result="shadow"/><feFlood flood-color="#000000" flood-opacity="0.55"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="linear-gradient-13" x1="605" y1="734" x2="605" y2="826" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc21f"/>
+      <stop offset="1" stop-color="#ff6a12"/>
+    </linearGradient>
+  </defs>
+  <title>soplos-store</title>
+  <g id="Layer_1" data-name="Layer 1">
+  </g>
+  <g id="Resplandor">
+  </g>
+  <g id="Cuerpo_tienda" data-name="Cuerpo tienda">
+  </g>
+  <g id="Baldosas">
+  </g>
+  <g id="Toldo">
+  </g>
+  <g id="Flecha_descarga" data-name="Flecha descarga">
+    <g filter="url(#filter-1)">
+      <path id="fi-glow" d="M188 1039 L996 1039 C1026.667 1039 1042 1054.333 1042 1085 L1042 1085 C1042 1115.667 1026.667 1131 996 1131 L188 1131 C157.333 1131 142 1115.667 142 1085 L142 1085 C142 1054.333 157.333 1039 188 1039 Z" fill="#ff7a12" opacity="0.55"/>
+    </g>
+    <g filter="url(#filter-2)">
+      <path id="fi-back" d="M85 200 C85 153.333 108.333 130 155 130 L420 130 C450 130 475.667 140.667 497 162 L565 230 L1025 230 C1071.667 230 1095 253.333 1095 300 L1095 970 C1095 1016.667 1071.667 1040 1025 1040 L155 1040 C108.333 1040 85 1016.667 85 970 Z" fill="url(#linear-gradient-1)" stroke="url(#linear-gradient-2)" stroke-width="12" stroke-linejoin="round"/>
+    </g>
+    <g filter="url(#filter-3)">
+      <path id="fi-s1" d="M167.8 269.2 L454.2 203.1 C485.4 195.9 504.6 207.9 511.8 239.1 L598.2 613.2 C605.4 644.4 593.4 663.6 562.2 670.8 L275.8 736.9 C244.6 744.1 225.4 732.1 218.2 700.9 L131.8 326.8 C124.6 295.6 136.6 276.4 167.8 269.2 Z" fill="url(#linear-gradient-3)" stroke="url(#linear-gradient-4)" stroke-width="12" stroke-linejoin="round"/>
+    </g>
+    <path id="fi-s1-square" d="M212 305.2 L274.4 290.8 C292.533 286.6 303.7 293.6 307.9 311.8 L322.3 374.1 C326.5 392.3 319.533 403.5 301.4 407.7 L239 422.1 C220.8 426.3 209.6 419.3 205.4 401.1 L191 338.8 C186.8 320.6 193.8 309.4 212 305.2 Z" fill="url(#linear-gradient-5)"/>
+    <g filter="url(#filter-4)">
+      <path id="fi-s3" d="M745.8 203.1 L1032.2 269.2 C1063.4 276.4 1075.4 295.6 1068.2 326.8 L981.8 700.9 C974.6 732.1 955.4 744.1 924.2 736.9 L637.8 670.8 C606.6 663.6 594.6 644.4 601.8 613.2 L688.2 239.1 C695.4 207.9 714.6 195.9 745.8 203.1 Z" fill="url(#linear-gradient-6)" stroke="url(#linear-gradient-7)" stroke-width="12" stroke-linejoin="round"/>
+    </g>
+    <path id="fi-s3-square" d="M925.6 290.8 L988 305.2 C1006.2 309.4 1013.2 320.6 1009 338.8 L994.6 401.1 C990.4 419.3 979.2 426.3 961 422.1 L898.6 407.7 C880.467 403.5 873.5 392.3 877.7 374.1 L892.1 311.8 C896.3 293.6 907.467 286.6 925.6 290.8 Z" fill="#fff3dc"/>
+    <g filter="url(#filter-5)">
+      <path id="fi-s2" d="M453 180 L747 180 C779 180 795 196 795 228 L795 612 C795 644 779 660 747 660 L453 660 C421 660 405 644 405 612 L405 228 C405 196 421 180 453 180 Z" fill="url(#linear-gradient-8)" stroke="url(#linear-gradient-9)" stroke-width="12" stroke-linejoin="round"/>
+    </g>
+    <path id="fi-line1" d="M467 253 L683 253 C694.333 253 700 258.667 700 270 L700 270 C700 281.333 694.333 287 683 287 L467 287 C455.667 287 450 281.333 450 270 L450 270 C450 258.667 455.667 253 467 253 Z" fill="#fff3dc"/>
+    <path id="fi-line2" d="M464 322 L636 322 C645.333 322 650 326.667 650 336 L650 336 C650 345.333 645.333 350 636 350 L464 350 C454.667 350 450 345.333 450 336 L450 336 C450 326.667 454.667 322 464 322 Z" fill="#fff3dc" opacity="0.6"/>
+    <path id="fi-line3" d="M464 378 L666 378 C675.333 378 680 382.667 680 392 L680 392 C680 401.333 675.333 406 666 406 L464 406 C454.667 406 450 401.333 450 392 L450 392 C450 382.667 454.667 378 464 378 Z" fill="#fff3dc" opacity="0.6"/>
+    <path id="fi-line4" d="M476 436 L674 436 C691.333 436 700 444.667 700 462 L700 462 C700 479.333 691.333 488 674 488 L476 488 C458.667 488 450 479.333 450 462 L450 462 C450 444.667 458.667 436 476 436 Z" fill="url(#linear-gradient-10)"/>
+    <g filter="url(#filter-6)">
+      <path id="fi-front" d="M177 590 C187.667 550 214.333 530 257 530 L1105 530 C1155 530 1173.667 554.667 1161 604 L1060 988 C1050 1022.667 1025.667 1040 987 1040 L155 1040 C111.667 1040 89 1018.333 87 975 Z" fill="url(#linear-gradient-11)" stroke="url(#linear-gradient-12)" stroke-width="12" stroke-linejoin="round"/>
+    </g>
+    <g filter="url(#filter-7)">
+      <path id="fi-label" d="M486 734 L724 734 C754.667 734 770 749.333 770 780 L770 780 C770 810.667 754.667 826 724 826 L486 826 C455.333 826 440 810.667 440 780 L440 780 C440 749.333 455.333 734 486 734 Z" fill="url(#linear-gradient-13)"/>
+    </g>
+    <path id="fi-slot" d="M527 768 L683 768 C691 768 695 772 695 780 L695 780 C695 788 691 792 683 792 L527 792 C519 792 515 788 515 780 L515 780 C515 772 519 768 527 768 Z" fill="#fff3dc"/>
+  </g>
+</svg>

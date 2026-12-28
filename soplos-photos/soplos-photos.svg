@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1254" height="1254" viewBox="0 0 1254 1254">
+  <defs>
+    <filter id="filter-1" filterUnits="userSpaceOnUse" x="-12.46" y="1005.77" width="1278.716" height="239.129" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="22.5"/></filter>
+    <linearGradient id="linear-gradient-1" x1="611.252" y1="112.982" x2="708.748" y2="907.018" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8a8a92"/>
+      <stop offset="1" stop-color="#4a4a50"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="595" y1="170" x2="595" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#57575d"/>
+      <stop offset="1" stop-color="#2a2a2e"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="595" y1="250" x2="595" y2="810" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#26262a"/>
+      <stop offset="1" stop-color="#151518"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="825" y1="315" x2="825" y2="465" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffe27a"/>
+      <stop offset="1" stop-color="#ffb31f"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="736.667" y1="489" x2="736.667" y2="790" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c9651a"/>
+      <stop offset="1" stop-color="#8a3d0c"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-6" x1="442" y1="414" x2="442" y2="790" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc21f"/>
+      <stop offset="1" stop-color="#ff6a12"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-7" x1="300" y1="854" x2="300" y2="1004" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b4b4bc"/>
+      <stop offset="1" stop-color="#77777f"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-8" x1="595" y1="854" x2="595" y2="1004" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc21f"/>
+      <stop offset="1" stop-color="#ff7d1a"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-9" x1="890" y1="854" x2="890" y2="1004" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b4b4bc"/>
+      <stop offset="1" stop-color="#77777f"/>
+    </linearGradient>
+  </defs>
+  <title>soplos-terminal</title>
+  <g id="Layer_1" data-name="Layer 1">
+  </g>
+  <g id="Resplandor">
+    <g filter="url(#filter-1)">
+      <ellipse cx="626.898" cy="1125.335" rx="569.858" ry="50.065" fill="#ff7a00" opacity="0.45"/>
+    </g>
+  </g>
+  <g id="Visor">
+    <path id="ph-back" d="M244.01 158.073 L978.494 67.89 C1027.829 61.832 1072.734 96.916 1078.792 146.251 L1154.351 761.629 C1160.408 810.965 1125.325 855.869 1075.99 861.927 L341.506 952.11 C292.171 958.168 247.266 923.084 241.208 873.749 L165.649 258.371 C159.592 209.035 194.675 164.131 244.01 158.073 Z" fill="url(#linear-gradient-1)" stroke="#1c1c1f" stroke-width="14" stroke-miterlimit="10"/>
+    <path id="ph-body" d="M195 170 L995 170 C1052.99 170 1100 217.01 1100 275 L1100 975 C1100 1032.99 1052.99 1080 995 1080 L195 1080 C137.01 1080 90 1032.99 90 975 L90 275 C90 217.01 137.01 170 195 170 Z" fill="url(#linear-gradient-2)" stroke="#1c1c1f" stroke-width="14" stroke-miterlimit="10"/>
+    <path id="ph-frame" d="M202 206 L988 206 C1029.974 206 1064 240.026 1064 282 L1064 968 C1064 1009.974 1029.974 1044 988 1044 L202 1044 C160.026 1044 126 1009.974 126 968 L126 282 C126 240.026 160.026 206 202 206 Z" fill="none" stroke="#ff9a1f" stroke-width="9" stroke-miterlimit="10"/>
+    <path id="ph-picture" d="M214 250 L976 250 C1000.301 250 1020 269.699 1020 294 L1020 766 C1020 790.301 1000.301 810 976 810 L214 810 C189.699 810 170 790.301 170 766 L170 294 C170 269.699 189.699 250 214 250 Z" fill="url(#linear-gradient-3)" stroke="#2a2a2e" stroke-width="6" stroke-miterlimit="10"/>
+    <circle id="ph-sun" cx="825" cy="390" r="75" fill="url(#linear-gradient-4)"/>
+    <path id="ph-mountain-far" d="M470 790 L720 500 C733.333 485.333 746.667 485.333 760 500 L1000 776 C1006.667 785.333 1003.333 790 990 790 Z" fill="url(#linear-gradient-5)"/>
+    <path id="ph-mountain" d="M190 790 L420 430 C434.667 408.667 449.333 408.667 464 430 L694 790 Z" fill="url(#linear-gradient-6)"/>
+    <path id="ph-thumb-1" d="M202 854 L398 854 C415.673 854 430 868.327 430 886 L430 972 C430 989.673 415.673 1004 398 1004 L202 1004 C184.327 1004 170 989.673 170 972 L170 886 C170 868.327 184.327 854 202 854 Z" fill="url(#linear-gradient-7)"/>
+    <path id="ph-thumb-2" d="M497 854 L693 854 C710.673 854 725 868.327 725 886 L725 972 C725 989.673 710.673 1004 693 1004 L497 1004 C479.327 1004 465 989.673 465 972 L465 886 C465 868.327 479.327 854 497 854 Z" fill="url(#linear-gradient-8)" stroke="#fff1c8" stroke-width="8" stroke-miterlimit="10"/>
+    <path id="ph-thumb-3" d="M792 854 L988 854 C1005.673 854 1020 868.327 1020 886 L1020 972 C1020 989.673 1005.673 1004 988 1004 L792 1004 C774.327 1004 760 989.673 760 972 L760 886 C760 868.327 774.327 854 792 854 Z" fill="url(#linear-gradient-9)"/>
+  </g>
+  <g id="Tecla">
+  </g>
+</svg>

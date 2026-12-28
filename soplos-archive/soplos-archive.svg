@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1254" height="1254" viewBox="0 0 1254 1254">
+  <defs>
+    <filter id="filter-1" filterUnits="userSpaceOnUse" x="-12.46" y="1005.77" width="1278.716" height="239.129" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="22.5"/></filter>
+    <linearGradient id="linear-gradient-1" x1="627" y1="300" x2="627" y2="1090" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#57575d"/>
+      <stop offset="1" stop-color="#2a2a2e"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="627" y1="110" x2="627" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8a8a92"/>
+      <stop offset="1" stop-color="#4a4a50"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="627" y1="117" x2="627" y2="1083" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#26262a"/>
+      <stop offset="1" stop-color="#151518"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="627" y1="470" x2="627" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd35a"/>
+      <stop offset="1" stop-color="#ff7d1a"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="627" y1="590" x2="627" y2="840" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffb52e"/>
+      <stop offset="1" stop-color="#e85a0c"/>
+    </linearGradient>
+  </defs>
+  <title>soplos-terminal</title>
+  <g id="Layer_1" data-name="Layer 1">
+  </g>
+  <g id="Resplandor">
+    <g filter="url(#filter-1)">
+      <ellipse cx="626.898" cy="1125.335" rx="569.858" ry="50.065" fill="#ff7a00" opacity="0.45"/>
+    </g>
+  </g>
+  <g id="Archivo">
+    <path id="ar-body" d="M250 300 L1004 300 C1059.228 300 1104 344.772 1104 400 L1104 990 C1104 1045.228 1059.228 1090 1004 1090 L250 1090 C194.772 1090 150 1045.228 150 990 L150 400 C150 344.772 194.772 300 250 300 Z" fill="url(#linear-gradient-1)" stroke="#1c1c1f" stroke-width="14" stroke-miterlimit="10"/>
+    <path id="ar-frame" d="M258 340 L996 340 C1033.555 340 1064 370.445 1064 408 L1064 982 C1064 1019.555 1033.555 1050 996 1050 L258 1050 C220.445 1050 190 1019.555 190 982 L190 408 C190 370.445 220.445 340 258 340 Z" fill="none" stroke="#ff9a1f" stroke-width="9" stroke-miterlimit="10"/>
+    <path id="ar-lid" d="M152 110 L1102 110 C1141.765 110 1174 142.235 1174 182 L1174 298 C1174 337.765 1141.765 370 1102 370 L152 370 C112.235 370 80 337.765 80 298 L80 182 C80 142.235 112.235 110 152 110 Z" fill="url(#linear-gradient-2)" stroke="#1c1c1f" stroke-width="14" stroke-miterlimit="10"/>
+    <path id="ar-lid-frame" d="M166 150 L1088 150 C1113.405 150 1134 170.595 1134 196 L1134 284 C1134 309.405 1113.405 330 1088 330 L166 330 C140.595 330 120 309.405 120 284 L120 196 C120 170.595 140.595 150 166 150 Z" fill="none" stroke="#ff9a1f" stroke-width="9" stroke-miterlimit="10"/>
+    <path id="ar-band" d="M557 117 L697 117 C708.046 117 717 125.954 717 137 L717 1063 C717 1074.046 708.046 1083 697 1083 L557 1083 C545.954 1083 537 1074.046 537 1063 L537 137 C537 125.954 545.954 117 557 117 Z" fill="url(#linear-gradient-3)"/>
+    <path id="ar-tooth-01" d="M581 140 L621 140 C628.732 140 635 146.268 635 154 L635 170 C635 177.732 628.732 184 621 184 L581 184 C573.268 184 567 177.732 567 170 L567 154 C567 146.268 573.268 140 581 140 Z" fill="#ffc21f"/>
+    <path id="ar-tooth-02" d="M633 192 L673 192 C680.732 192 687 198.268 687 206 L687 222 C687 229.732 680.732 236 673 236 L633 236 C625.268 236 619 229.732 619 222 L619 206 C619 198.268 625.268 192 633 192 Z" fill="#ffb81f"/>
+    <path id="ar-tooth-03" d="M581 244 L621 244 C628.732 244 635 250.268 635 258 L635 274 C635 281.732 628.732 288 621 288 L581 288 C573.268 288 567 281.732 567 274 L567 258 C567 250.268 573.268 244 581 244 Z" fill="#ffae1f"/>
+    <path id="ar-tooth-04" d="M633 296 L673 296 C680.732 296 687 302.268 687 310 L687 326 C687 333.732 680.732 340 673 340 L633 340 C625.268 340 619 333.732 619 326 L619 310 C619 302.268 625.268 296 633 296 Z" fill="#ffa31e"/>
+    <path id="ar-tooth-05" d="M581 348 L621 348 C628.732 348 635 354.268 635 362 L635 378 C635 385.732 628.732 392 621 392 L581 392 C573.268 392 567 385.732 567 378 L567 362 C567 354.268 573.268 348 581 348 Z" fill="#ff991d"/>
+    <path id="ar-tooth-06" d="M633 400 L673 400 C680.732 400 687 406.268 687 414 L687 430 C687 437.732 680.732 444 673 444 L633 444 C625.268 444 619 437.732 619 430 L619 414 C619 406.268 625.268 400 633 400 Z" fill="#ff8f1c"/>
+    <path id="ar-tooth-07" d="M581 880 L621 880 C628.732 880 635 886.268 635 894 L635 910 C635 917.732 628.732 924 621 924 L581 924 C573.268 924 567 917.732 567 910 L567 894 C567 886.268 573.268 880 581 880 Z" fill="#ff801a"/>
+    <path id="ar-tooth-08" d="M633 932 L673 932 C680.732 932 687 938.268 687 946 L687 962 C687 969.732 680.732 976 673 976 L633 976 C625.268 976 619 969.732 619 962 L619 946 C619 938.268 625.268 932 633 932 Z" fill="#ff7618"/>
+    <path id="ar-tooth-09" d="M581 984 L621 984 C628.732 984 635 990.268 635 998 L635 1014 C635 1021.732 628.732 1028 621 1028 L581 1028 C573.268 1028 567 1021.732 567 1014 L567 998 C567 990.268 573.268 984 581 984 Z" fill="#ff6e14"/>
+    <path id="ar-slider" d="M577 470 L677 470 C704.614 470 727 492.386 727 520 L727 590 C727 617.614 704.614 640 677 640 L577 640 C549.386 640 527 617.614 527 590 L527 520 C527 492.386 549.386 470 577 470 Z" fill="url(#linear-gradient-4)" stroke="#fff1c8" stroke-width="8" stroke-miterlimit="10"/>
+    <path id="ar-pull" d="M623 590 L631 590 C661.928 590 687 615.072 687 646 L687 784 C687 814.928 661.928 840 631 840 L623 840 C592.072 840 567 814.928 567 784 L567 646 C567 615.072 592.072 590 623 590 Z" fill="url(#linear-gradient-5)" stroke="#1c1c1f" stroke-width="10" stroke-miterlimit="10"/>
+    <path id="ar-pull-hole" d="M625 710 L629 710 C644.464 710 657 722.536 657 738 L657 778 C657 793.464 644.464 806 629 806 L625 806 C609.536 806 597 793.464 597 778 L597 738 C597 722.536 609.536 710 625 710 Z" fill="#1b1b1e"/>
+  </g>
+  <g id="Tecla">
+  </g>
+</svg>
