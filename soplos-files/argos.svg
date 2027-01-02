@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1254" height="1254" viewBox="0 0 1254 1254">
+  <defs>
+    <filter id="filter-1" filterUnits="userSpaceOnUse" x="136" y="1024" width="982" height="166" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="12"/></filter>
+    <filter id="filter-2" filterUnits="userSpaceOnUse" x="86" y="84" width="1082" height="752" data-vc-blend="multiply" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="6"/><feOffset dx="0" dy="10" result="shadow"/><feFlood flood-color="#000000" flood-opacity="0.45"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="linear-gradient-1" x1="627" y1="120" x2="627" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffb52e"/>
+      <stop offset="1" stop-color="#d9480a"/>
+    </linearGradient>
+    <filter id="filter-3" filterUnits="userSpaceOnUse" x="12.258" y="235.5" width="1229.484" height="854" data-vc-blend="multiply" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="7.5"/><feOffset dx="0" dy="18" result="shadow"/><feFlood flood-color="#000000" flood-opacity="0.55"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="linear-gradient-2" x1="627" y1="285" x2="627" y2="1040" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4e4e55"/>
+      <stop offset="1" stop-color="#222226"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="627" y1="278" x2="627" y2="1047" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc21f"/>
+      <stop offset="1" stop-color="#ff6a12"/>
+    </linearGradient>
+    <filter id="filter-4" filterUnits="userSpaceOnUse" x="132" y="385" width="990" height="574" data-vc-blend="multiply" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="6"/><feOffset dx="0" dy="12" result="shadow"/><feFlood flood-color="#000000" flood-opacity="0.55"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="linear-gradient-4" x1="627" y1="440" x2="627" y2="904" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2a2a2e"/>
+      <stop offset="1" stop-color="#141416"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="627" y1="417" x2="627" y2="927" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc21f"/>
+      <stop offset="1" stop-color="#ff6a12"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-6" x1="627" y1="494" x2="627" y2="850" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc21f"/>
+      <stop offset="1" stop-color="#ff6a12"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-7" x1="627" y1="580" x2="627" y2="764" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2a2a2e"/>
+      <stop offset="1" stop-color="#141416"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-8" x1="627" y1="613" x2="627" y2="731" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffe08a"/>
+      <stop offset="1" stop-color="#ff9a24"/>
+    </linearGradient>
+  </defs>
+  <title>argos</title>
+  <g id="Argos">
+    <g filter="url(#filter-1)">
+      <path id="ar-glow" d="M220 1062 L1034 1062 C1064 1062 1080 1077 1080 1107 C1080 1137 1064 1152 1034 1152 L220 1152 C190 1152 174 1137 174 1107 C174 1077 190 1062 220 1062 Z" fill="#ff7a12" opacity="0.55"/>
+    </g>
+    <g filter="url(#filter-2)">
+      <path id="ar-back" d="M122 190 C122 145 147 120 192 120 L430 120 C468 120 488 133 510 158 L530 181 C546 199 560 205 585 205 L1062 205 C1107 205 1132 230 1132 275 L1132 800 L122 800 Z" fill="url(#linear-gradient-1)" stroke="#1b1b1e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g filter="url(#filter-3)">
+      <path id="ar-front" d="M62 440 C59 392 84 367 130 367 L440 367 C480 367 499 354 520 330 L534 314 C553 293 572 285 604 285 L1124 285 C1170 285 1195 310 1192 358 L1136 972 C1132 1018 1107 1040 1062 1040 L192 1040 C147 1040 122 1018 118 972 Z" fill="url(#linear-gradient-2)" stroke="url(#linear-gradient-3)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path id="ar-map" d="M627 347 C806.497 347 952 492.502 952 672 C952 851.497 806.497 997 627 997 C447.502 997 302 851.497 302 672 C302 492.502 447.502 347 627 347 Z" fill="none" stroke="#ff9a24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.38"/>
+    <line id="ar-ray0" x1="812.3" y1="857.3" x2="856.8" y2="901.8" fill="none" stroke="#ff9a24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.38"/>
+    <line id="ar-ray1" x1="627" y1="934" x2="627" y2="997" fill="none" stroke="#ff9a24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.38"/>
+    <line id="ar-ray2" x1="441.7" y1="857.3" x2="397.2" y2="901.8" fill="none" stroke="#ff9a24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.38"/>
+    <line id="ar-ray3" x1="441.7" y1="486.7" x2="397.2" y2="442.2" fill="none" stroke="#ff9a24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.38"/>
+    <line id="ar-ray4" x1="627" y1="410" x2="627" y2="347" fill="none" stroke="#ff9a24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.38"/>
+    <line id="ar-ray5" x1="812.3" y1="486.7" x2="856.8" y2="442.2" fill="none" stroke="#ff9a24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.38"/>
+    <g filter="url(#filter-4)">
+      <path id="ar-eye" d="M187 672 C327 502 467 440 627 440 C787 440 927 502 1067 672 C927 842 787 904 627 904 C467 904 327 842 187 672 Z" fill="url(#linear-gradient-4)" stroke="url(#linear-gradient-5)" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path id="ar-iris" d="M627 494 C725.309 494 805 573.691 805 672 C805 770.309 725.309 850 627 850 C528.691 850 449 770.309 449 672 C449 573.691 528.691 494 627 494 Z" fill="url(#linear-gradient-6)" stroke="#1b1b1e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon id="ar-compass" points="627,514 673,626 785,672 673,718 627,830 581,718 469,672 581,626" fill="#1b1b1e"/>
+    <path id="ar-pupil" d="M627 580 C677.812 580 719 621.188 719 672 C719 722.812 677.812 764 627 764 C576.188 764 535 722.812 535 672 C535 621.188 576.188 580 627 580 Z" fill="url(#linear-gradient-7)"/>
+    <circle id="ar-ring" cx="627" cy="672" r="50" fill="none" stroke="url(#linear-gradient-8)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle id="ar-light" cx="565" cy="606" r="34" fill="#fff3dc"/>
+  </g>
+</svg>

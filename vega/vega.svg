@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1254" height="1254" viewBox="0 0 1254 1254">
+  <title>vega</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <polygon points="14,348 284,256 378,442 784,1200 470,1200" fill="#ffc43a"/>
+    <path d="M14 348 L156 66 C169.333 52.667 182.667 50 196 58 C199.333 72.667 201.333 94.333 202 123 L331 240 Z" fill="#ffd448"/>
+    <polygon points="14,348 284,256 378,442" fill="#eb962b"/>
+    <polygon points="1240,348 970,256 876,442 470,1200 784,1200" fill="#ff802c"/>
+    <path d="M1240 348 L1098 66 C1084.667 52.667 1071.333 50 1058 58 C1054.667 72.667 1052.667 94.333 1052 123 L923 240 Z" fill="#fb5c41"/>
+    <polygon points="1240,348 970,256 876,442" fill="#d84135"/>
+  </g>
+</svg>

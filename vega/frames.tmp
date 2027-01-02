@@ -1,0 +1,4 @@
+{'id': 'user.vega_fold', 'ok': True, 'shaderCheck': 'ok', 'shaders': {'ink': {'log': '', 'ok': True}, 'paper': {'log': '', 'ok': True}}, 'stats': {'elapsedMs': 2.931, 'instanceCount': 8, 'luaBytesPeak': 382818, 'meshCount': 8, 'triangleCount': 84, 'vertexCount': 100}}
+15 [['Vega Fold'], ['balls_bottom'], ['balls_top'], ['wave_br'], ['wave_tl'], ['sat1'], ['sat2'], ['ring1'], ['ring2'], ['ring3'], ['glow'], ['particles'], ['bg']]
+7.4 /home/soplos/.var/app/org.cutwire.Drift/cache/CutWire Drift/CutWire Drift/agent-images/2/capture-48374f46-7f32-4b37-a3ee-887ac8228937.png
+14 /home/soplos/.var/app/org.cutwire.Drift/cache/CutWire Drift/CutWire Drift/agent-images/2/capture-503c44f4-e9e6-4786-8c16-7fcced1b76c7.png

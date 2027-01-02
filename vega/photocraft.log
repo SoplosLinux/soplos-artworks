@@ -1,0 +1,158 @@
+2026-12-30T05:51:07.015Z INFO  [main] photocraft::app_dirs: settings directory (Platform): Some("/home/soplos/.config/photocraft")
+2026-12-30T05:51:07.016Z INFO  [main] photocraft: PhotoCraft 0.25.0 (ce1b4ec66, 2026-12-28), log file /home/soplos/.config/photocraft/logs/photocraft.log
+2026-12-30T05:51:07.102Z INFO  [main] photocraft: running as a separate PhotoCraft: automation (--control) runs its own process
+photocraft: control token file: /home/soplos/.photocraft-token
+2026-12-30T05:51:07.161Z INFO  [main] photocraft: presentation: autovsync, latency 1
+2026-12-30T05:51:07.161Z INFO  [main] photocraft: GPU startup: Plan { backend: Gl, env: None, reason: None, remember: false } (0.38 ms)
+2026-12-30T05:51:10.946Z INFO  [main] photocraft_ui_egui::canvas::gpu_canvas: gpu canvas: target Rgba8Unorm, max texture 16384, tile 8192, 16F canvas Budget, video memory unknown
+photocraft: control server listening on 127.0.0.1:7878
+2026-12-30T05:51:11.960Z INFO  [gpu-compositor-build] photocraft_gpu::pipelines: GPU compositor: no effect-map pipelines (Validation Error
+    
+    Caused by:
+      In Device::create_render_pipeline, label = 'fs_mshift'
+        Color state [0] is invalid
+          Format R32Float is not renderable
+    ); layer effects use the CPU
+2026-12-30T05:51:14.642Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines actionsPanel.tool_recording, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.642Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines actionsPanel.load, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.642Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines actionsPanel.clear_all, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines actionsPanel.stop_recording, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines actionsPanel.duplicate, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines actionsPanel.delete, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines actionsPanel.save, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines actionsPanel.start_recording, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines actionsPanel.insert_menu_item, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines actionsPanel.insert_path, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines actionsPanel.insert_stop, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines actionsPanel.new_action, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines actionsPanel.new_set, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines actionsPanel.playback_options, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines actionsPanel.record_again, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines actionsPanel.replace, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines actionsPanel.play, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines actionsPanel.reset, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines brushSettingsPanel.clear_controls, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines brushSettingsPanel.copy_texture, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines brushSettingsPanel.new_preset, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines brushSettingsPanel.reset_locks, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.rename, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.convert_all, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.convert_one, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.delete, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.preset_manager, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.large_list, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.load_presets, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.new, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.print_size_set, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.replace_presets, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.reset_presets, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.reset_tool, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.reset_all_tools, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.save_presets, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.show_all, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.show_current, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.small_list, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.sort_by_tool, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.text_only, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines toolPresetsPanel.type_set, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines channelsPanel.merge_spot, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines channelsPanel.merge_channels, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines channelsPanel.split_channels, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines channelsPanel.duplicate, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines channelsPanel.delete, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines channelsPanel.new_spot_channel, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines channelsPanel.new_channel, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines channelsPanel.channel_options, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines layers.lock_layers_dialog, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines layersPanel.collapse_all, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines layersPanel.show_filters, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines layersPanel.panel_options, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines layersPanel.clip_thumbnails, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.change_text_orientation, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.faux_italic, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.fractional_widths, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.faux_bold, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.no_break, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.contextual_alternates, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.stylistic_alternates, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.titling_alternates, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.swash, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.fractions, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.kana, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.discretionary_ligatures, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.standard_ligatures, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.ordinals, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.proportional_metrics, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.roman_italics, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.reset_character, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.standard_vertical_roman_alignment, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.underline, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.subscript, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.superscript, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.system_layout, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.strikethrough, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.tate_chu_yoko, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.all_caps, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines characterMenu.small_caps, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines colorPanel.current_colors, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines colorPanel.copy_html, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines colorPanel.copy_hex, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines colorPanel.brightness_cube, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines colorPanel.hue_cube, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines colorPanel.cmyk_spectrum, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines colorPanel.rgb_spectrum, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines colorPanel.web_safe_ramp, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines colorPanel.grayscale_ramp, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines colorPanel.grayscale_slider, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines colorPanel.cmyk_sliders, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines colorPanel.hsb_sliders, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines colorPanel.lab_sliders, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines colorPanel.rgb_sliders, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines colorPanel.web_color_sliders, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines colorPanel.color_wheel, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines presets.load, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines presets.grid_view, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines presets.save, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines presets.new_group, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines presets.list_view, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines textStyles.rename, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines textStyles.duplicate, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines textStyles.delete, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines textStyles.new, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines textStyles.options, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines textStyles.clear_override, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines textStyles.redefine, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines scopes.all_channels_view, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines scopes.compact_view, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines scopes.expanded_view, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines scopes.show_channels_in_color, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines scopes.show_statistics, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines scopes.refresh, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines info.color_samplers, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines swatches.export_act, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines swatches.export_exchange, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines swatches.new_group, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines swatches.new_swatch, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines swatches.replace, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines properties.auto_select_parameter, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines properties.reset_photo_filters, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines properties.reset_posterize, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines paragraphMenu.bottom_to_bottom_leading, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines paragraphMenu.every_line_composer, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines paragraphMenu.hyphenation, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines paragraphMenu.justification, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines paragraphMenu.latin_and_east_asian_layout, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines paragraphMenu.roman_hanging_punctuation, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines paragraphMenu.reset_paragraph, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines paragraphMenu.single_line_composer, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines paragraphMenu.top_to_top_leading, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.643Z WARN  [main] craft_ui_contract::runtime::commands::board: the app catalog defines paragraphMenu.world_ready_layout, which a linked command set defines: the set's definition is the command's
+2026-12-30T05:51:14.706Z INFO  [main] photocraft_ui_egui::frame_stages: slow frame: 99.3 ms on the cpu path: input 45.6, command 0.0, damage 0.0, composite 0.0, upload 0.0, gpu -, present -; refresh none 0 px
+2026-12-30T05:51:19.820Z INFO  [main] photocraft_ui_egui::frame_stages: slow frame: 415.7 ms on the gpu path: input 85.7, command 0.0, damage 0.0, composite 254.9, upload 0.0, gpu 2.3, present 3.9; refresh gpu-full 1572516 px
+2026-12-30T05:51:19.895Z INFO  [main] photocraft_ui_egui::render_path: render path: vega-s.svg: CPU (unsupported: layer effects need float effect-map render targets, which this GPU lacks)
+2026-12-30T05:52:57.920Z INFO  [main] photocraft_ui_egui::frame_stages: slow frame: 71.4 ms on the gpu path: input 1.3, command 0.0, damage 0.0, composite 0.0, upload 0.0, gpu -, present 6.4; refresh none 0 px (4 more slow frames)
+2026-12-30T05:53:11.780Z INFO  [main] photocraft_ui_egui::frame_stages: slow frame: 193.7 ms on the gpu path: input 41.2, command 0.0, damage 0.0, composite 130.8, upload 0.0, gpu 0.9, present 4.4; refresh gpu-full 1572516 px
+2026-12-30T05:53:11.818Z INFO  [main] photocraft_ui_egui::render_path: render path: vega-s.svg: CPU (unsupported: layer effects need float effect-map render targets, which this GPU lacks)
+2026-12-30T05:53:20.543Z INFO  [main] photocraft_ui_egui::frame_stages: slow frame: 81.3 ms on the gpu path: input 0.9, command 0.0, damage 0.0, composite 0.0, upload 0.0, gpu -, present 4.4; refresh none 0 px (3 more slow frames)
+2026-12-30T05:54:23.488Z INFO  [main] photocraft_ui_egui::frame_stages: slow frame: 66.9 ms on the gpu path: input 2.1, command 0.0, damage 0.0, composite 0.0, upload 0.0, gpu -, present 7.2; refresh none 0 px
+2026-12-30T05:54:54.218Z INFO  [main] photocraft_ui_egui::frame_stages: slow frame: 82.0 ms on the gpu path: input 6.2, command 0.0, damage 0.0, composite 0.0, upload 0.0, gpu -, present 4.3; refresh none 0 px

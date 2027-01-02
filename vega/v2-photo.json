@@ -1,0 +1,13 @@
+[
+["doc_open", {"path": "vega/vega-s.svg"}],
+["command_run", {"id": "layer.layerStyle.gradientOverlay", "params": {"layer": "Shape 1", "angle": 90, "stops": [[0, "#121011"], [1, "#1d1a1b"]]}}],
+["command_run", {"id": "layer.layerStyle.gradientOverlay", "params": {"layer": "Shape 2", "angle": 90, "stops": [[0, "#262523"], [1, "#35332f"]]}}],
+["command_run", {"id": "layer.layerStyle.gradientOverlay", "params": {"layer": "Shape 3", "angle": 151.7, "stops": [[0, "#dd861c"], [0.265, "#dd861c"], [0.4, "#f6ab2e"], [0.58, "#ffc23b"], [1, "#ffd446"]]}}],
+["command_run", {"id": "layer.layerStyle.gradientOverlay", "params": {"layer": "Shape 4", "angle": 109, "stops": [[0, "#f39a2d"], [1, "#dd8220"]]}}],
+["command_run", {"id": "layer.layerStyle.gradientOverlay", "params": {"layer": "Shape 5", "angle": 90, "stops": [[0, "#ffc640"], [1, "#ffd84e"]]}}],
+["command_run", {"id": "layer.layerStyle.gradientOverlay", "params": {"layer": "Shape 6", "angle": 61.8, "stops": [[0, "#ffb640"], [0.3, "#ffa235"], [0.6, "#fd8230"], [0.92, "#fb6331"], [1, "#fb6331"]]}}],
+["command_run", {"id": "layer.layerStyle.gradientOverlay", "params": {"layer": "Shape 7", "angle": 71, "stops": [[0, "#dc4638"], [1, "#be3029"]]}}],
+["command_run", {"id": "layer.layerStyle.gradientOverlay", "params": {"layer": "Shape 8", "angle": 90, "stops": [[0, "#f95a3a"], [1, "#fd6c48"]]}}],
+["doc_save", {"path": "vega/vega-s.psd"}],
+["doc_export", {"path": "vega/vega-s.png"}]
+]

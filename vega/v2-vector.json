@@ -1,0 +1,13 @@
+[
+["run_command", {"command": "file.new", "params": {"name": "vega-s", "width": 1254, "height": 1254, "units": "Pixels"}}],
+["draw_path", {"d": "M627 180 L527 365 L627 550 Z", "fill": "#161415", "stroke": "none"}],
+["draw_path", {"d": "M627 180 L727 365 L627 550 Z", "fill": "#2b2a28", "stroke": "none"}],
+["draw_path", {"d": "M9.6 349.7 L271 252 L375.4 441.8 L784 1204 L470 1204 Z", "fill": "#ffc840", "stroke": "none"}],
+["draw_path", {"d": "M9.6 349.7 L271 252 L375.4 441.8 Z", "fill": "#ec972b", "stroke": "none"}],
+["draw_path", {"d": "M9.6 349.7 L137 78.3 Q151.2 47.6 172.4 50 Q193.7 57.1 193.7 87.8 Q193.7 116.1 210.2 132.6 L323.5 241.2 Z", "fill": "#fed045", "stroke": "none"}],
+["draw_path", {"d": "M1244.4 349.7 L983 252 L878.6 441.8 L470 1204 L784 1204 Z", "fill": "#ff9330", "stroke": "none"}],
+["draw_path", {"d": "M1244.4 349.7 L983 252 L878.6 441.8 Z", "fill": "#d64136", "stroke": "none"}],
+["draw_path", {"d": "M1244.4 349.7 L1117 78.3 Q1102.8 47.6 1081.6 50 Q1060.3 57.1 1060.3 87.8 Q1060.3 116.1 1043.8 132.6 L930.5 241.2 Z", "fill": "#fb5c3e", "stroke": "none"}],
+["save_file", {"path": "/home/soplos/Documentos/Projects/soplos-artwork/vega/vega-s.vectorcraft"}],
+["export", {"path": "/home/soplos/Documentos/Projects/soplos-artwork/vega/vega-s.svg", "format": "svg"}]
+]

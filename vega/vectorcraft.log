@@ -1,0 +1,16 @@
+2026-12-30T09:51:14.636Z INFO  [main] vectorcraft: VectorCraft 0.27.0 (stable)
+2026-12-30T09:51:14.647Z INFO  [main] vectorcraft: VectorCraft 0.27.0, log file /home/soplos/.config/vectorcraft/logs/vectorcraft.log
+2026-12-30T09:51:14.684Z INFO  [main] vectorcraft: display GPUs (PCI vendor:device): 15ad:0405
+2026-12-30T09:51:14.689Z INFO  [main] vectorcraft: requested window surface: autovsync, frame latency 1
+2026-12-30T09:51:20.588Z INFO  [main] vectorcraft::gpu: graphics adapters: llvmpipe (LLVM 22.1.8, 256 bits) (Vulkan, Cpu, Vulkan:10005:0000); SVGA3D; build: RELEASE;  LLVM; (Gl, Other, Gl:SVGA3D; build: RELEASE;  LLVM;)
+2026-12-30T09:51:20.588Z INFO  [main] vectorcraft::gpu: drawing on SVGA3D; build: RELEASE;  LLVM; (Gl, Other): no adapter matches a display GPU, so power preference None
+2026-12-30T09:51:20.670Z INFO  [main] vectorcraft::tablet::x11: tablet: the X server lists no pen (a pointer device with an "Abs Pressure" valuator): a pen draws at full pressure
+2026-12-30T09:51:20.910Z INFO  [main] vectorcraft: rendering with SVGA3D; build: RELEASE;  LLVM; (Gl, Other) (power preference None)
+control token file: /home/soplos/.vectorcraft-token
+2026-12-30T09:51:20.912Z INFO  [main] vectorcraft: control channel: Listening { addr: 127.0.0.1:7979, .. }
+2026-12-30T09:51:20.912Z INFO  [main] vectorcraft: control channel confined to the automation roots: read /home/soplos/Documentos/Projects/soplos-artwork; write /home/soplos/Documentos/Projects/soplos-artwork
+2026-12-30T09:52:10.793Z WARN  [main] craft_ui_contract::runtime::commands::board: the command tool.select is in no registered command set: it is an app command with its id as its label
+2026-12-30T09:52:10.920Z WARN  [main] craft_ui_contract::runtime::commands::board: the command ui.transform.flipHorizontal is in no registered command set: it is an app command with its id as its label
+2026-12-30T09:52:10.920Z WARN  [main] craft_ui_contract::runtime::commands::board: the command ui.transform.flipVertical is in no registered command set: it is an app command with its id as its label
+2026-12-30T09:52:10.921Z WARN  [main] craft_ui_contract::runtime::commands::board: the command window.panel.activate is in no registered command set: it is an app command with its id as its label
+2026-12-30T09:53:20.883Z WARN  [craft-clipboard-probe] craft_platform::clipboard::reopen: the X11 connection for the clipboard's formats is unavailable (no X11 display); a check retries in 2s, a Copy or Paste in 1s
